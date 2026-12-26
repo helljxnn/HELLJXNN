@@ -4,7 +4,7 @@
 
 ### ✨ I'm Jenn — Software Developer | Cybersecurity | AI 🧠
 
-*Building things, breaking things, and learning endlessly* 🚀
+*Building things, breaking things, and learning endlessly.* 🚀
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jennifer%20Lascarro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jennifer-lascarro-sosa-054169308)
 
